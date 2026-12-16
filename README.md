@@ -26,7 +26,6 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 
 ![C#](https://img.shields.io/badge/C%23-Desarrollo-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge)
-
 ![SQL Server](https://img.shields.io/badge/SQL_Server-Base_de_datos-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 **Herramientas**
@@ -52,12 +51,10 @@ Aplicación de escritorio desarrollada como parte de mi formación en Analista e
 
 **Participación:** colaboración en el desarrollo de funcionalidades y componentes del sistema.
 
-[Consultar repositorio](github.com/Ramil-Micaias/PuntoVenta-Proyecto)
+[Consultar repositorio](https://github.com/Ramil-Micaias/PuntoVenta-Proyecto.git)
 
 ---
 
 <div align="center">
-
-**Construyendo conocimientos, proyecto a proyecto.**
 
 </div>
