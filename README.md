@@ -24,12 +24,14 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 [![My Skills](https://skillicons.dev/icons?i=cs,dotnet,azure,git,github,vs)](https://skillicons.dev)
 
 **Lenguajes y desarrollo**
+[![Lenguajes](https://skillicons.dev/icons?i=cs,dotnet)](https://skillicons.dev)
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET Framework](https://img.shields.io/badge/.NET%20FRAMEWORK-512BD4?style=for-the-badge)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 
 **Herramientas**
+[![Herramientas](https://skillicons.dev/icons?i=git,github,vs)](https://skillicons.dev)
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
