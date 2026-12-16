@@ -24,7 +24,11 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 
 **Lenguajes y desarrollo**
 
-[![Lenguajes](https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,sqlserver)](https://github.com/LelouchFR/skill-icons)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="45" alt="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="45" alt=".NET" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="45" alt="SQL Server" />
+</p>
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET%20FRAMEWORK-512BD4?style=for-the-badge)
@@ -32,7 +36,11 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 
 **Herramientas**
 
-[![Herramientas](https://go-skill-icons.vercel.app/api/icons?i=git,github,vs)](https://github.com/LelouchFR/skill-icons)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="45" alt="Visual Studio" />
+</p>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
