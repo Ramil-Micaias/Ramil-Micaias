@@ -1,4 +1,6 @@
- <div align="center">
+<div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Ramil Micaias - Analista en Sistemas">
+</div>
 
 # RAMIL MICAIAS
 
