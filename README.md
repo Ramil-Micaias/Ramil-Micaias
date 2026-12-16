@@ -24,15 +24,15 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 
 **Lenguajes y desarrollo**
 
-![C#](https://img.shields.io/badge/C%23-Desarrollo-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL_Server-Base_de_datos-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 
 **Herramientas**
 
-![Git](https://img.shields.io/badge/Git-Control_de_versiones-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Colaboración-181717?style=flat-square&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-IDE-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
 
 ## Proyectos destacados
 
