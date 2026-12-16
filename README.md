@@ -25,7 +25,8 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 **Lenguajes y desarrollo**
 
 ![C#](https://img.shields.io/badge/C%23-Desarrollo-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET_Framework-Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge)
+
 ![SQL Server](https://img.shields.io/badge/SQL_Server-Base_de_datos-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 **Herramientas**
