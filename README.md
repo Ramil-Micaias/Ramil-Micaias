@@ -21,6 +21,7 @@ Actualmente, continúo profundizando mis conocimientos técnicos mediante el est
 Me interesa comprender no solamente cómo funciona el software, sino también qué problemas resuelve y de qué manera puede contribuir a mejorar el funcionamiento de una organización.
 
 ## Tecnologías y herramientas
+[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,azure,git,github,vs)](https://skillicons.dev)
 
 **Lenguajes y desarrollo**
 
