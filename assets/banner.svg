@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="280"
+     viewBox="0 0 1200 280">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0B14"/>
+      <stop offset="100%" stop-color="#17112A"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32"
+            fill="none"
+            stroke="#A78BFA"
+            stroke-opacity=".09"
+            stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+
+  <circle cx="1030" cy="110" r="145"
+          fill="#7C3AED" opacity=".10"/>
+  <circle cx="1030" cy="110" r="105"
+          fill="none" stroke="#A78BFA"
+          stroke-opacity=".25" stroke-width="1"/>
+  <circle cx="1030" cy="110" r="72"
+          fill="none" stroke="#A78BFA"
+          stroke-opacity=".20" stroke-width="1"/>
+
+  <path d="M900 0L1200 280M1000 0L1200 200"
+        stroke="#A78BFA"
+        stroke-opacity=".10" stroke-width="1"/>
+
+  <rect x="66" y="65" width="5" height="145"
+        rx="2.5" fill="url(#accent)"/>
+
+  <text x="96" y="116"
+        fill="#FFFFFF"
+        font-family="Arial, sans-serif"
+        font-size="47"
+        font-weight="700"
+        letter-spacing="2">
+    RAMIL MICAIAS
+  </text>
+
+  <text x="98" y="155"
+        fill="#B9A6F5"
+        font-family="Arial, sans-serif"
+        font-size="18"
+        letter-spacing="4">
+    ANALISTA EN SISTEMAS
+  </text>
+
+  <line x1="98" y1="180" x2="390" y2="180"
+        stroke="#7C3AED" stroke-width="2"/>
+
+  <text x="98" y="208"
+        fill="#B7B4C7"
+        font-family="Arial, sans-serif"
+        font-size="14"
+        letter-spacing="1">
+    SOFTWARE DEVELOPMENT · TECHNOLOGY
+  </text>
+
+  <text x="1030" y="119"
+        fill="#C4B5FD"
+        font-family="monospace"
+        font-size="64"
+        text-anchor="middle"
+        font-weight="700">
+    { }
+  </text>
+
+  <circle cx="1120" cy="226" r="3" fill="#A78BFA"/>
+  <circle cx="1140" cy="226" r="3" fill="#7C3AED"/>
+  <circle cx="1160" cy="226" r="3" fill="#A78BFA"/>
+
+</svg>
