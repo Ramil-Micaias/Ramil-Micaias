@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1500&color=C4B5FD&center=true&vCenter=true&width=600&lines=Tecnolog%C3%ADa+%C2%B7+Desarrollo+de+software+%C2%B7+Soluciones+digitales" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1500&color=C4B5FD&center=true&vCenter=true&width=800&lines=Tecnolog%C3%ADa+%C2%B7+Desarrollo+de+software+%C2%B7+Soluciones+digitales" alt="Typing SVG" />
 </div>
 
 ---
