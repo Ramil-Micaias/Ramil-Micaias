@@ -1,11 +1,9 @@
- <div align="center">
+<div align="center">
   <img src="assets/banner.svg" width="100%" alt="Ramil Micaias - Analista en Sistemas">
 </div>
 
 <div align="center">
-
-**Tecnología · Desarrollo de software · Soluciones digitales**
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1500&color=C4B5FD&center=true&vCenter=true&width=600&lines=Tecnolog%C3%ADa+%C2%B7+Desarrollo+de+software+%C2%B7+Soluciones+digitales" alt="Typing SVG" />
 </div>
 
 ---
