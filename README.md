@@ -8,7 +8,7 @@
 
 ---
 
-## Sobre mí
+# Sobre mí
 
 Soy Analista en Sistemas, interesado en el desarrollo de software, la tecnología aplicada a los negocios y la optimización de procesos.
 
@@ -20,7 +20,7 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 
 ## Tecnologías y herramientas
 
-**Lenguajes y desarrollo**
+### Lenguajes y desarrollo
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge)
