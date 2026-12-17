@@ -7,7 +7,6 @@
 </div>
 
 ---
-
 # Sobre mí
 
 Soy Analista en Sistemas, interesado en el desarrollo de software, la tecnología aplicada a los negocios y la optimización de procesos.
@@ -26,7 +25,7 @@ Me interesa comprender no solamente cómo funciona el software, sino también qu
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge)
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 
-**Herramientas**
+### Herramientas
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -46,8 +45,6 @@ Aplicación de escritorio desarrollada como parte de mi formación en Analista e
 - Programación orientada a objetos.
 - Arquitectura de software en capas.
 - Gestión de usuarios, seguridad y productos.
-
-**Participación:** colaboración en el desarrollo de funcionalidades y componentes del sistema.
 
 [Consultar repositorio](https://github.com/Ramil-Micaias/PuntoVenta-Proyecto.git)
 
