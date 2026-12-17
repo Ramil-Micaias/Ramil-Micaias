@@ -46,7 +46,7 @@ Aplicación de escritorio desarrollada como parte de mi formación en Analista e
 - Arquitectura de software en capas.
 - Gestión de usuarios, seguridad y productos.
 
-[Consultar repositorio](https://github.com/Ramil-Micaias/PuntoVenta-Proyecto.git)
+[![Consultar repositorio](https://img.shields.io/badge/Consultar_repositorio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramil-Micaias/PuntoVenta-Proyecto)
 
 ---
 
